@@ -1,24 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Hugo Fernandes Da Silva — AI, Software Development and FinTech</title>
-<desc id="desc">Navy blue banner with subtle grid and abstract financial and technology lines.</desc>
-<defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a5f"/></linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#93c5fd" stroke-opacity=".09"/></pattern>
-<radialGradient id="glow"><stop stop-color="#2563eb" stop-opacity=".28"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
-</defs>
-<rect width="1200" height="340" rx="18" fill="url(#bg)"/>
-<rect width="1200" height="340" rx="18" fill="url(#grid)"/>
-<ellipse cx="600" cy="155" rx="520" ry="240" fill="url(#glow)"/>
-<g fill="none" stroke="#60a5fa" stroke-width="2" opacity=".34">
-<path d="M0 278 65 235 116 252 175 190 230 210 285 158"/>
-<path d="M915 254 970 207 1025 225 1080 151 1136 175 1200 103"/>
-<path d="M0 298H92L137 318H245M955 42h112l38 39h95"/>
-</g>
-<g fill="#93c5fd" opacity=".55"><circle cx="65" cy="235" r="4"/><circle cx="116" cy="252" r="4"/><circle cx="175" cy="190" r="4"/><circle cx="230" cy="210" r="4"/><circle cx="970" cy="207" r="4"/><circle cx="1025" cy="225" r="4"/><circle cx="1080" cy="151" r="4"/><circle cx="1136" cy="175" r="4"/></g>
-<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
-<text x="600" y="70" font-size="21" font-weight="700" letter-spacing="9" fill="#93c5fd">HFDS</text>
-<text x="600" y="153" font-size="51" font-weight="700" fill="#f8fafc">Hugo Fernandes Da Silva</text>
-<text x="600" y="207" font-size="25" fill="#bfdbfe">Artificial Intelligence · Software Development · FinTech</text>
-<path d="M550 237h100" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
-<text x="600" y="280" font-size="16" letter-spacing="4" fill="#cbd5e1">LEARN · BUILD · INNOVATE</text>
-</g></svg>
+  <title id="title">Hugo Fernandes Da Silva — AI, Software Development and FinTech</title>
+  <desc id="desc">Navy blue banner with subtle grid and abstract financial and technology lines.</desc>
+
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#93c5fd" stroke-opacity=".09"/>
+    </pattern>
+
+    <radialGradient id="glow">
+      <stop stop-color="#2563eb" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <ellipse cx="600" cy="155" rx="520" ry="240" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#60a5fa" stroke-width="2" opacity=".34">
+    <path d="M0 278 65 235 116 252 175 190 230 210 285 158"/>
+    <path d="M915 254 970 207 1025 225 1080 151 1136 175 1200 103"/>
+    <path d="M0 298H92L137 318H245M955 42h112l38 39h95"/>
+  </g>
+
+  <g fill="#93c5fd" opacity=".55">
+    <circle cx="65" cy="235" r="4"/>
+    <circle cx="116" cy="252" r="4"/>
+    <circle cx="175" cy="190" r="4"/>
+    <circle cx="230" cy="210" r="4"/>
+    <circle cx="970" cy="207" r="4"/>
+    <circle cx="1025" cy="225" r="4"/>
+    <circle cx="1080" cy="151" r="4"/>
+    <circle cx="1136" cy="175" r="4"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="140" font-size="51" font-weight="700" fill="#f8fafc">
+      Hugo Fernandes Da Silva
+    </text>
+    <text x="600" y="194" font-size="25" fill="#bfdbfe">
+      Artificial Intelligence · Software Development · FinTech
+    </text>
+    <path d="M550 224h100" stroke="#60a5fa" stroke-width="3" stroke-linecap="round"/>
+    <text x="600" y="270" font-size="16" letter-spacing="4" fill="#cbd5e1">
+      LEARN · BUILD · INNOVATE
+    </text>
+  </g>
+</svg>
