@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Hugo Fernandes Da Silva — Artificial Intelligence, Software Development and FinTech" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Hugo Fernandes Da Silva — Artificial Intelligence, Software Development and FinTech" width="100%" />
 
 **First-year Artificial Intelligence student · France**
 
