@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title description">
+  <title id="title">Hugo Fernandes Da Silva — AI student and aspiring FinTech developer</title>
+  <desc id="description">A midnight-blue editorial banner with an abstract market trend and a network of connected nodes.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081222"/>
+      <stop offset=".58" stop-color="#101e36"/>
+      <stop offset="1" stop-color="#132f53"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1" y1="1" y2="0">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" stroke="#90b5e3" stroke-opacity=".1" fill="none"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1198" height="286" x="1" y="1" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="288" fill="url(#background)"/>
+    <rect x="775" width="425" height="288" fill="url(#grid)"/>
+    <path d="M790 248 847 205 885 222 934 153 984 174 1043 90 1091 111 1175 38" fill="none" stroke="#5da4f5" stroke-width="2" opacity=".23"/>
+    <path d="M776 225 828 201 867 214 915 157 956 174 1000 125 1043 143 1100 74 1191 36" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#78dbfa" stroke="#102039" stroke-width="2.5">
+      <circle cx="828" cy="201" r="5"/><circle cx="915" cy="157" r="5"/><circle cx="1000" cy="125" r="5"/>
+      <circle cx="1100" cy="74" r="5"/>
+    </g>
+    <g stroke="#5694d3" stroke-opacity=".52" stroke-width="1.5" fill="none">
+      <path d="M872 44 937 62 973 28M937 62 1002 90 1075 36M937 62 915 157M1002 90 1043 143 1083 213 1144 188 1182 232M1100 74 1144 188"/>
+      <circle cx="937" cy="62" r="17" stroke-opacity=".21"/><circle cx="1043" cy="143" r="22" stroke-opacity=".21"/>
+    </g>
+    <g fill="#8ac4ff">
+      <circle cx="872" cy="44" r="3"/><circle cx="937" cy="62" r="4"/><circle cx="973" cy="28" r="3"/><circle cx="1002" cy="90" r="4"/><circle cx="1075" cy="36" r="3"/><circle cx="1043" cy="143" r="4"/><circle cx="1083" cy="213" r="3"/><circle cx="1144" cy="188" r="4"/><circle cx="1182" cy="232" r="3"/>
+    </g>
+    <path d="M58 90h62" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="58" y="152" fill="#f1f5f9" font-size="52" font-weight="700" letter-spacing="-1.4">Hugo Fernandes Da Silva</text>
+      <text x="60" y="197" fill="#b9d5fa" font-size="26" font-weight="400">AI student · Aspiring FinTech developer</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="286" rx="18" stroke="#35577a" stroke-width="2" fill="none"/>
+</svg>
