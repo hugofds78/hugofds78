@@ -1,52 +1,59 @@
 <div align="center">
+  <img src="./assets/profile-hero-v3.svg" width="100%" alt="Hugo Fernandes Da Silva — Artificial Intelligence student and aspiring FinTech developer" />
 
-<img src="./assets/profile-banner.svg" alt="Hugo Fernandes Da Silva — Artificial Intelligence, Software Development and FinTech" width="100%" />
+  **English** · [Français](README.fr.md)
 
-**First-year Artificial Intelligence student · France**
-
-[**Portfolio**](https://hugofds78.github.io/portfolio/) &nbsp;·&nbsp; [**My projects**](https://hugofds78.github.io/portfolio/projects.html) &nbsp;·&nbsp; [**Contact**](https://hugofds78.github.io/portfolio/contact.html)
-
+  [**Portfolio**](https://hugofds78.github.io/portfolio/) &nbsp;·&nbsp; [**Projects**](https://hugofds78.github.io/portfolio/projects.html) &nbsp;·&nbsp; [**Contact**](https://hugofds78.github.io/portfolio/contact.html)
 </div>
 
 ## About me
 
-I'm a first-year Bachelor's student in Artificial Intelligence, interested in software development and financial technologies. I develop my skills through coursework and personal projects, with the goal of becoming a software developer in FinTech.
+I'm a first-year Artificial Intelligence Bachelor's student in France, building practical software while developing my programming skills. My goal is to become a FinTech software developer and make financial data easier to understand.
 
-- **Software development:** building web applications and exploring backend development.
-- **Artificial intelligence:** learning AI fundamentals and exploring practical applications.
-- **Finance & FinTech:** exploring financial markets, data analysis and decision-support tools.
+My interests bring together **software engineering, data analysis, artificial intelligence and finance**.
 
-## Technical skills
+## Selected work
 
-Technologies I am learning and using in academic and personal projects.
+<table>
+  <tr>
+    <td width="210" valign="top"><a href="https://hugofds78.github.io/portfolio/projects/project1.html"><img src="https://raw.githubusercontent.com/hugofds78/portfolio/main/assets/image_project1.png" width="210" alt="Concept illustration — Financial Intelligence Hub" /></a></td>
+    <td valign="top"><strong><a href="https://hugofds78.github.io/portfolio/projects/project1.html">Financial Intelligence Hub</a></strong><br/><sub>In development · Python · Financial analytics · AI exploration</sub><br/><br/>A personal software project bringing market analysis and financial risk monitoring into one application. I define the requirements, design its architecture and develop Python analysis tools. AI integration is a project goal.<br/><br/><a href="https://hugofds78.github.io/portfolio/projects/project1.html">Explore project →</a></td>
+  </tr>
+  <tr>
+    <td width="210" valign="top"><a href="https://hugofds78.github.io/portfolio/projects/project2.html"><img src="https://raw.githubusercontent.com/hugofds78/portfolio/main/assets/image_project2.png" width="210" alt="Concept illustration — Slime Ranch Bot" /></a></td>
+    <td valign="top"><strong><a href="https://hugofds78.github.io/portfolio/projects/project2.html">Slime Ranch Bot</a></strong><br/><sub>In development · JavaScript · Node.js · discord.js</sub><br/><br/>A Discord community bot. As its lead developer, I design and test commands for moderation, role management and announcements.<br/><br/><a href="https://hugofds78.github.io/portfolio/projects/project2.html">Explore project →</a></td>
+  </tr>
+  <tr>
+    <td width="210" valign="top"><a href="https://hugofds78.github.io/portfolio/projects/project3.html"><img src="https://raw.githubusercontent.com/hugofds78/portfolio/main/assets/image_project3.png" width="210" alt="Concept illustration — Slime Ranch Tycoon" /></a></td>
+    <td valign="top"><strong><a href="https://hugofds78.github.io/portfolio/projects/project3.html">Slime Ranch Tycoon</a></strong><br/><sub>In development · Luau · Roblox Studio · Team Create</sub><br/><br/>A collaborative Roblox game at Goo Ranch Studios. As founder, I coordinate the team and contribute to development and testing.<br/><br/><a href="https://hugofds78.github.io/portfolio/projects/project3.html">Explore project →</a></td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="./assets/skills.svg" alt="Python, JavaScript, HTML5, CSS, Bootstrap, Node.js, Git, GitHub and Luau" width="720" />
-</p>
+<sub>Concept illustrations from my portfolio. Public project descriptions are available without access to private repositories.</sub>
 
-## Featured projects
+**[Personal portfolio](https://hugofds78.github.io/portfolio/)** — A responsive website presenting my background, skills and projects. [Source code](https://github.com/hugofds78/portfolio).
 
-| Project | Overview |
+## Technical toolkit
+
+| Area | Technologies used or studied |
 | :--- | :--- |
-| **[Financial Intelligence Hub](https://hugofds78.github.io/portfolio/projects/project1.html)** | A financial analysis and decision-support platform.<br><sub>Python · AI · Finance · In development</sub> |
-| **[Discord Community Bot](https://hugofds78.github.io/portfolio/projects/project2.html)** | A bot for Discord community management and automation.<br><sub>JavaScript · Node.js · In development</sub> |
-| **[Slime Tycoon](https://hugofds78.github.io/portfolio/projects/project3.html)** | Collaborative development of a Roblox tycoon game.<br><sub>Luau · Roblox Studio · In development</sub> |
-| **[Personal Portfolio](https://hugofds78.github.io/portfolio/)** | A responsive website showcasing my background, skills and projects.<br><sub>HTML · CSS · Bootstrap · JavaScript · [Source code](https://github.com/hugofds78/portfolio)</sub> |
+| Programming | <img src="https://raw.githubusercontent.com/hugofds78/portfolio/main/assets/logos/python.svg" height="25" width="25" alt="" /> Python &nbsp; <img src="https://raw.githubusercontent.com/hugofds78/portfolio/main/assets/logos/javascript.svg" height="25" width="25" alt="" /> JavaScript &nbsp; Luau |
+| Web development | <img src="https://raw.githubusercontent.com/hugofds78/portfolio/main/assets/logos/html.svg" height="25" width="25" alt="" /> HTML5 &nbsp; <img src="https://raw.githubusercontent.com/hugofds78/portfolio/main/assets/logos/css.svg" height="25" width="25" alt="" /> CSS &nbsp; <img src="https://raw.githubusercontent.com/hugofds78/portfolio/main/assets/logos/bootstrap.svg" height="25" width="25" alt="" /> Bootstrap |
+| Backend & automation | Node.js · discord.js |
+| Tools & collaboration | <img src="https://raw.githubusercontent.com/hugofds78/portfolio/main/assets/logos/git.svg" height="25" width="25" alt="" /> Git &nbsp; GitHub · Roblox Studio · Team Create |
 
-Some project source code is private. Public project descriptions are available on my portfolio.
+<sub>Logos from [Devicon](https://devicon.dev/) ([MIT](https://github.com/hugofds78/portfolio/blob/main/assets/logos/LICENSE.txt)).</sub>
 
-## GitHub activity
+## What I'm working towards
 
-Explore my [public repositories](https://github.com/hugofds78?tab=repositories) and [contribution activity](https://github.com/hugofds78#js-contribution-activity). GitHub's native contribution calendar on my profile updates automatically.
+- Developing stronger foundations in Python, algorithms and software architecture.
+- Exploring ways to apply AI and data analysis to financial decision-support tools.
+- Learning to build reliable software through real projects, testing and teamwork.
 
-## Let's connect
+## Activity & contact
 
-I'm interested in learning, building projects and exploring opportunities in software development, AI and FinTech.
+[GitHub contributions](https://github.com/hugofds78#js-contribution-activity) · [Public repositories](https://github.com/hugofds78?tab=repositories)
 
-<div align="center">
+I'm open to internship opportunities and conversations about software development, AI and FinTech.
 
-[**Visit my portfolio**](https://hugofds78.github.io/portfolio/) &nbsp;·&nbsp; [**Get in touch**](https://hugofds78.github.io/portfolio/contact.html)
-
-<sub>Building at the intersection of technology and finance.</sub>
-
-</div>
+[**Visit my portfolio**](https://hugofds78.github.io/portfolio/) · [**Get in touch**](https://hugofds78.github.io/portfolio/contact.html)
